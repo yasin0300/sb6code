@@ -1,0 +1,1 @@
+/usr/bin/c++  -D_LINUX -Wl,--dependency-file=CMakeFiles/tesssubdivmodes.dir/link.d CMakeFiles/tesssubdivmodes.dir/src/tesssubdivmodes/tesssubdivmodes.cpp.o -o bin/tesssubdivmodes   -L/home/yasin/OpenGL/sb6code/lib  -Wl,-rpath,/home/yasin/OpenGL/sb6code/lib lib/libsb6.a /home/yasin/OpenGL/sb6code/extern/glfw-2.7.6/lib/x11/libglfw.a -lXrandr -lX11 -lGL -lrt -ldl -lpthread -lm

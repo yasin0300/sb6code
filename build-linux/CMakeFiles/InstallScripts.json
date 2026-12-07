@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/yasin/OpenGL/sb6code/build-linux/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

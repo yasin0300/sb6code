@@ -1,0 +1,1 @@
+/usr/bin/c++  -D_LINUX -Wl,--dependency-file=CMakeFiles/fragcolorfrompos.dir/link.d CMakeFiles/fragcolorfrompos.dir/src/fragcolorfrompos/fragcolorfrompos.cpp.o -o bin/fragcolorfrompos   -L/home/yasin/OpenGL/sb6code/lib  -Wl,-rpath,/home/yasin/OpenGL/sb6code/lib lib/libsb6.a /home/yasin/OpenGL/sb6code/extern/glfw-2.7.6/lib/x11/libglfw.a -lXrandr -lX11 -lGL -lrt -ldl -lpthread -lm
